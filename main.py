@@ -2,7 +2,7 @@ import os
 from math import gcd, isqrt
 
 # Deterministic Miller-Rabin bases for n < 2^64.
-_BASES = (2, 3, 5, 7, 11, 13)
+_BASES = (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37)
 # Product of the odd primes up to 47, for one-gcd small-factor screening.
 _SMALL = (3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47)
 _PRIMORIAL = 1
